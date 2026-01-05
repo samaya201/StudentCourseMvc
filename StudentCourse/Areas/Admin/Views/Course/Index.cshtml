@@ -1,0 +1,56 @@
+﻿@model List<Course>
+<div class="container">
+	<div class=" row">
+        <table class="table table-striped">
+            <thead>
+                <a class="btn btn-primary my-3"
+                   asp-area="Admin"
+                   asp-controller="Course"
+                   asp-action="Create">
+                    Add New Course
+                </a>
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Description</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var course in Model)
+                {
+                    <tr>
+                        <td>@course.Id</td>
+                        <td>@course.Name</td>
+                        <td>@course.Description</td>
+                        <td>@course.Price</td>
+                        <td>
+                            <div class="action-buttons">
+                                <a class="btn btn-sm btn-primary"
+                                   asp-action="Detail"
+                                   asp-route-id="@course.Id">
+                                    Detail
+                                </a>
+
+                                <a class="btn btn-sm btn-warning"
+                                   asp-action="Update"
+                                   asp-route-id="@course.Id">
+                                    Update
+                                </a>
+
+                                <a class="btn btn-sm btn-danger deleteBtn"
+                                   asp-action="Delete"
+                                   asp-route-id="@course.Id">
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+
+
+            </tbody>
+        </table>
+	</div>
+</div>
