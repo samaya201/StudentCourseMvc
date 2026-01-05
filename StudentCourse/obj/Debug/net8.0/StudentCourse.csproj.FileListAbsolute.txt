@@ -250,3 +250,4 @@ C:\Users\student\Desktop\carrrrr\StudentCourse\StudentCourse\obj\Debug\net8.0\re
 C:\Users\student\Desktop\carrrrr\StudentCourse\StudentCourse\obj\Debug\net8.0\StudentCourse.pdb
 C:\Users\student\Desktop\carrrrr\StudentCourse\StudentCourse\obj\Debug\net8.0\StudentCourse.genruntimeconfig.cache
 C:\Users\student\Desktop\carrrrr\StudentCourse\StudentCourse\obj\Debug\net8.0\ref\StudentCourse.dll
+C:\Users\student\Desktop\carrrrr\StudentCourse\StudentCourse\obj\Debug\net8.0\StudentCourse.sourcelink.json
